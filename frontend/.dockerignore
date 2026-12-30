@@ -1,0 +1,12 @@
+# Node dependencies and Next.js build artifacts (built cleanly inside Docker)
+node_modules/
+.next/
+out/
+
+# Environment files and secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
